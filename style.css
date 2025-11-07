@@ -1,0 +1,117 @@
+/* Definição de variáveis de cor para facilitar futuras alterações */
+:root {
+    --background-dark: #1A1A1D; /* Fundo principal, cinza escuro */
+    --container-dark: #2C2C2F;  /* Fundo do container principal */
+    --primary-text: #EFEFEF;    /* Cor do texto principal, branco */
+    --accent-color: #00C896;     /* Cor de destaque (verde-azulado) */
+    --hover-color: #4E4E50;      /* Cor para o hover dos links de navegação */
+}
+
+/* Estilos gerais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--background-dark);
+    color: var(--primary-text);
+    line-height: 1.6;
+}
+
+#app {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: var(--container-dark);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--hover-color);
+}
+
+/* Cabeçalho e Navegação */
+header {
+    background-color: rgba(0,0,0,0.2); /* Fundo semi-transparente para o cabeçalho */
+    padding: 1rem 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--primary-text);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: var(--hover-color);
+}
+
+/* Estilo para o link ativo */
+nav a.active {
+    background-color: var(--accent-color);
+    color: var(--background-dark); /* Texto escuro para contrastar com o fundo */
+}
+
+/* Conteúdo Principal */
+main {
+    padding: 20px 40px;
+    min-height: 300px;
+}
+
+section h1 {
+    color: var(--accent-color);
+    border-bottom: 2px solid var(--hover-color);
+    padding-bottom: 10px;
+}
+
+section ul {
+    list-style-type: none; /* Remove os marcadores padrão */
+    padding-left: 0;
+}
+
+section li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+/* Adiciona um marcador com a cor de destaque */
+section li::before {
+    content: '»';
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+
+/* Rodapé */
+footer {
+    background-color: rgba(0,0,0,0.2); /* Mesmo fundo do cabeçalho */
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.social-icons p {
+    margin: 0 0 15px 0;
+    font-size: 0.9em;
+    color: #aaa;
+}
+
+.social-icons a {
+    color: var(--primary-text);
+    font-size: 28px;
+    margin: 0 12px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--accent-color);
+    transform: scale(1.2); /* Efeito de zoom no hover */
+}

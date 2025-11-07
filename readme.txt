@@ -1,0 +1,1 @@
+Dê um duplo clique no ficheiro index.html. Ele irá abrir automaticamente no browser, caso contrario escolha a opção abrir com o seu browser.

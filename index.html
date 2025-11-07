@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Currículo SPA</title>
+    <!-- Link para o ficheiro de estilos -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Link para a biblioteca Font Awesome para os ícones das redes sociais -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <div id="app">
+        <header>
+            <nav>
+                <a href="#" @click.prevent="changeSection('quem-sou-eu')" :class="{ active: activeSection === 'quem-sou-eu' }">Quem Sou Eu?</a>
+                <a href="#" @click.prevent="changeSection('o-que-faco')" :class="{ active: activeSection === 'o-que-faco' }">O que faço?</a>
+                <a href="#" @click.prevent="changeSection('hobbies')" :class="{ active: activeSection === 'hobbies' }">Hobbies</a>
+            </nav>
+        </header>
+
+        <main>
+            <section v-if="activeSection === 'quem-sou-eu'">
+                <h1>Quem Sou Eu?</h1>
+                <p>Olá! O meu nome é Hugo Alexandre.</p>
+                <p>Sou um entusiasta das tecnologias e desenvolvimento web, sempre à procura de aprender coisas novas e aplicar os meus conhecimentos para criar soluções inovadoras.</p>
+                <p>Sou licenciado em Engenharia informática pela Universidade Aberta. </p>
+            </section>
+
+            <section v-if="activeSection === 'o-que-faco'">
+                <h1>O que faço? </h1>
+                <ul>
+                    <li>Sou explicador e atualmente estou a frequentar o mestrado em Engenharia Informática da Universidade Aberta.</li>
+                </ul>
+            </section>
+
+            <section v-if="activeSection === 'hobbies'">
+                <h1>Os meus Hobbies</h1>
+                <p>Nos meus tempos livres, gosto de:</p>
+                <ul>
+                    <li>Ler livros de história.</li>
+                    <li>Praticar desporto ao ar livre, principalmente corrida.</li>
+                    <li>Explorar novas tecnologias e frameworks de programação.</li>
+                    <li>Ouvir música e podcasts.</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <div class="social-icons">
+                <p>Redes sociais:</p>
+                <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Importa a biblioteca Vue.js -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <!-- Importa o ficheiro de lógica da aplicação -->
+    <script src="app.js"></script>
+
+</body>
+</html>
